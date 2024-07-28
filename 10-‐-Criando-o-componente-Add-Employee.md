@@ -27,3 +27,15 @@
 
 ![image](https://github.com/user-attachments/assets/a7fefa3d-6310-47ce-86f7-053f1d6c7d78)
 
+* fazer que quando ocorre o submit um método aconteça
+* lembre-se esse método é criado na lógica do componente
+* esse método "conversa" com o service que é onde realmente ocorre os métodos HTTPS no frontend
+* antes de criar o método na lógica é melhor criar um método no service que é um POST
+
+![image](https://github.com/user-attachments/assets/141d597d-af45-45c2-9f9d-0f880735010e)
+
+* agora vamos criar o método que vai conversar com esse service na lógica
+
+![image](https://github.com/user-attachments/assets/05b3029f-9f44-4f13-ba3f-f509ad33b260)
+
+* o método da lógica chama o método do service que chama o método do backend
