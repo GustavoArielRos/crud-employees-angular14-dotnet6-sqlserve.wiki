@@ -45,8 +45,24 @@
 ![image](https://github.com/user-attachments/assets/6c61e7d2-a494-4db5-a376-e924235815c3)
 
 
-# Método para editar um Empregado(get{id})
+# Método para editar um Empregado(put)
+
+## Lógica do Componente
+
+![image](https://github.com/user-attachments/assets/95130bc6-db48-4dda-9086-510e92cf7f49)
 
 
+## Visualização do componente
+
+![image](https://github.com/user-attachments/assets/0da68c11-cd74-4479-971a-3946576be1e7)
+
+
+## Service do método
+
+![image](https://github.com/user-attachments/assets/bf537b35-9e28-49a6-bf4a-7ba269de1536)
+
+## Método na API (backend)
+
+![image](https://github.com/user-attachments/assets/acb3d5c5-fff0-4845-9b09-faf32e803aff)
 
 * html -> logica -> service -> api backend -> service -> logica -> html
