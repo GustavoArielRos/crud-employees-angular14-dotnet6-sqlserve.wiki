@@ -27,6 +27,9 @@
 
 ![image](https://github.com/user-attachments/assets/a7fefa3d-6310-47ce-86f7-053f1d6c7d78)
 
+![image](https://github.com/user-attachments/assets/aa86f8f5-4004-4acc-a603-af1c68c27dff)
+
+
 * fazer que quando ocorre o submit um método aconteça
 * lembre-se esse método é criado na lógica do componente
 * esse método "conversa" com o service que é onde realmente ocorre os métodos HTTPS no frontend
